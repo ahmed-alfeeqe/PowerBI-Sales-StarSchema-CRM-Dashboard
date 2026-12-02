@@ -1,0 +1,16 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.lnk
+
+# Office / Power BI temporary lock files
+~$*
+*.tmp
+*.bak
+*.log
+
+# Local caches
+.vscode/
+__pycache__/
+*.pyc
