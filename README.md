@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Enterprise Sales, Star Schema & CRM Power BI Dashboard" width="100%" />
+  <img src="assets/banner.png" alt="Multi-Schema Sales, Star Schema & CRM Power BI Dashboard" width="100%" />
 </p>
 
 <p align="center">
@@ -10,9 +10,9 @@
   <img src="https://img.shields.io/badge/License-MIT-2E9E6B?style=for-the-badge" alt="MIT License" />
 </p>
 
-# Power BI — Enterprise Sales, Star Schema & CRM Relationships Dashboard (v4)
+# Power BI — Multi-Schema Sales, Star Schema & CRM Relationships Dashboard (v4)
 
-An executive 5-page **Power BI** analytics and data-modeling suite styled with a custom **Dark Navy-Teal** theme (`1280×800`). It combines multi-market sales analytics (**Global Superstore**, **US Taxed Product Sales**, and **Egypt Branch Sales**) alongside relational data-modeling patterns (**Star Schema**, **One-to-One**, and **Many-to-Many via Bridge Dimension**).
+A 5-page **Power BI** analytics and data-modeling suite styled with a custom **Dark Navy-Teal** theme (`1280×800`) spanning **4 semantic models, 24 DAX measures, and 19 relationships**. It combines multi-market sales analytics (**Global Superstore**, **US Taxed Product Sales**, and **Egypt Branch Sales**) alongside relational data-modeling patterns (**Star Schema**, **One-to-One**, and **Many-to-Many via Bridge Dimension**).
 
 ---
 
@@ -138,5 +138,5 @@ PowerBI-Sales-StarSchema-CRM-Dashboard/
 
 ## Author
 
-**Ahmed Alfeeqe** — Data Analyst & BI Developer  
-GitHub: [@ahmed-alfeeqe](https://github.com/ahmed-alfeeqe)
+**Ahmed Alfeqi** — Data Analyst & BI Specialist  
+GitHub: [@ahmed-alfeeqe](https://github.com/ahmed-alfeeqe) · Portfolio: [ahmedalfeqi.is-a.dev](https://ahmedalfeqi.is-a.dev)
