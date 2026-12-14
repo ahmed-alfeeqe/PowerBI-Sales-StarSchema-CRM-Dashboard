@@ -4,7 +4,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Power%20BI-Desktop-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI Desktop" />
-  <img src="https://img.shields.io/badge/Version-v4%20Verified-2DD4BF?style=for-the-badge" alt="Version v4" />
+  <img src="https://img.shields.io/badge/Version-v4-2DD4BF?style=for-the-badge" alt="Version v4" />
   <img src="https://img.shields.io/badge/Data%20Modeling-Star%20Schema%20%7C%201%3A1%20%7C%20M%3AM-5B9BD5?style=for-the-badge" alt="Data Modeling" />
   <img src="https://img.shields.io/badge/Theme-Dark%20Navy--Teal-0B1D2E?style=for-the-badge" alt="Custom Dark Theme" />
   <img src="https://img.shields.io/badge/License-MIT-2E9E6B?style=for-the-badge" alt="MIT License" />
@@ -71,7 +71,7 @@ flowchart LR
 
 ## v4 Data Model & Dashboard Enhancements
 
-Key data-engineering and visual fixes verified in **v4**:
+Key data-engineering and visual fixes implemented in **v4**:
 
 - **Filter-Responsive `Return Rate`:** Fixed `Returned Orders` filter propagation so slicing by year works accurately (e.g., 2014 now reports **5.5%** instead of 30.5%; overall **296 returned orders / 5.9%**).
 - **Unique Surrogate Keys:**
@@ -83,7 +83,7 @@ Key data-engineering and visual fixes verified in **v4**:
   - Added `InteractionDate` and `TransactionDate` to CRM & M2M Sales tables, plus new measures **`Avg Ship Days`** and **`EG Customers`**.
   - Styled all slicers as dark-theme **Dropdown** controls with light text and filled empty filter slots (`Segment`, `Year`, `Category`, `City`).
   - Added value-based sorting across all charts/tables and renamed `Top Products` to **`Top Products by Sales`** (sorted descending).
-- **Verified Totals:** Superstore **\$2,297,201** · US **\$140,278** · Egypt **3,702,300**.
+- **Model Totals:** Superstore **\$2,297,201** · US **\$140,278** · Egypt **3,702,300**.
 
 ---
 
@@ -113,7 +113,7 @@ PowerBI-Sales-StarSchema-CRM-Dashboard/
 │   ├── banner.png                         # Repository hero banner
 │   └── page_bg.png                        # Custom 1280x800 dark gradient canvas
 ├── dashboard/
-│   └── Week14_PowerBI_Dashboard_v4.pbix   # Verified v4 Power BI Desktop workbook
+│   └── Week14_PowerBI_Dashboard_v4.pbix   # v4 Power BI Desktop workbook
 ├── theme/
 │   └── Week14-Dark-Navy-Teal.json         # Power BI custom dark theme JSON
 ├── .gitignore
